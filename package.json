@@ -5,7 +5,7 @@
   "main": "./lib/index.js",
   "dependencies": {
     "pkginfo": "0.2.x",
-    "passport-oauth-no-web-server": "0.1.15"
+    "@producteca/passport-oauth-no-web-server": "0.1.16"
   },
   "bugs": {
     "url": "https://github.com/andreskir/passport-mercadolibre-no-web-server/issues"
