@@ -1,18 +1,21 @@
 {
-  "name": "passport-mercadolibre-no-web-server",
-  "version": "0.0.4",
+  "name": "@producteca/passport-mercadolibre-no-web-server",
+  "version": "0.0.5",
   "description": "MercadoLibre OAuth2 strategy for Passport.",
   "main": "./lib/index.js",
+  "files": [
+    "lib"
+  ],
   "dependencies": {
     "pkginfo": "0.2.x",
-    "passport-oauth-no-web-server": "0.1.15"
+    "@producteca/passport-oauth-no-web-server": "0.1.16"
   },
   "bugs": {
-    "url": "https://github.com/andreskir/passport-mercadolibre-no-web-server/issues"
+    "url": "https://github.com/Parsimotion/passport-mercadolibre-no-web-server/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/andreskir/passport-mercadolibre-no-web-server"
+    "url": "git+https://github.com/Parsimotion/passport-mercadolibre-no-web-server.git"
   },
   "keywords": [
     "passport",
